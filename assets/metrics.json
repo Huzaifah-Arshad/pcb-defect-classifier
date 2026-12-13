@@ -1,0 +1,51 @@
+{
+  "split": "test",
+  "n": 460,
+  "accuracy": 0.9978260869565218,
+  "macro_f1": 0.9979005743711626,
+  "per_class": {
+    "missing_hole": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 74.0
+    },
+    "mouse_bite": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 77.0
+    },
+    "open_circuit": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 72.0
+    },
+    "short": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 78.0
+    },
+    "spur": {
+      "precision": 1.0,
+      "recall": 0.987012987012987,
+      "f1-score": 0.9934640522875817,
+      "support": 77.0
+    },
+    "spurious_copper": {
+      "precision": 0.9879518072289156,
+      "recall": 1.0,
+      "f1-score": 0.9939393939393939,
+      "support": 82.0
+    }
+  },
+  "misclassified": [
+    {
+      "file": "01_spur_05_2.jpg",
+      "true": "spur",
+      "pred": "spurious_copper"
+    }
+  ]
+}
